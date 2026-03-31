@@ -7,3 +7,6 @@ Features:
 - Task creation
 - Deadlines
 - Progress tracking
+
+## Additional information
+This repository contains the history of changes for the project.
