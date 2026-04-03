@@ -1,2 +1,3 @@
 This file was created for Laboratory work №5.
 Topic: Version control using Git.
+Lab 6: first change in branch-1.
